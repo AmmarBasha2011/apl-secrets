@@ -7,7 +7,6 @@ SECRETS_FUNCS = {
     "سر_سداسي": "secrets.token_hex",
     "سر_آمن_لرابط": "secrets.token_urlsafe",
     "سر_بايتات": "secrets.token_bytes",
-      "سر_حددي": "secrets.token_int",
     "سر_في_مجال": "_apl_secret_int",
     "اختر_عشوائي": "secrets.choice",
     "مقارنة_آمنة": "secrets.compare_digest",
